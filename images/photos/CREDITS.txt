@@ -1,0 +1,7 @@
+Photo credits (all free under the Unsplash License, https://unsplash.com/license)
+- Braai grid (braai-selection, why-quality, services-braai): Andrik Langfield - https://unsplash.com/photos/iPNilBHvNvg
+- Steaks over fire (hero-braai): Cristi Caval - https://unsplash.com/photos/iWWpbq41Gvc
+- Raw poultry (fresh-poultry): Eiliv Aceron - https://unsplash.com/photos/DNQLBdGdld0
+- Raw marbled steaks (fresh-meat): Sergey Kotenev - https://unsplash.com/photos/ZKv9WGWMOLk
+To swap in real HendricksMeat photos: put the photo in tools/originals/ named after the slot
+(e.g. hero-braai.jpg) and run: python tools/optimise_images.py
